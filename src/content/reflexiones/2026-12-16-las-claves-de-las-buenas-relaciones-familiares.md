@@ -14,7 +14,7 @@ Se hace mucho daño a sí mismo quien produce dolor a alguno de sus padres, no s
 
 *"El que respeta a su madre acumula tesoros, el que honra a su padre se alegrará de sus hijos, y cuando rece, será escuchado"* (Eclesiástico&nbsp;3,4_5).
 
-**¿Buenas relaciones familiares. Cuál es la clave?**
+**Buenas relaciones familiares. ¿Cuál es la clave?**
 
 Cada miembro de la familia tiene una diferente.
 
