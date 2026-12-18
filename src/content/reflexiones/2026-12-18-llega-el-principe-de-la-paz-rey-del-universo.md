@@ -8,7 +8,7 @@ La Hermandad del Sagrado Corazón de Jesús les anuncia una noticia sensacional,
 
 - **Paz.** Una paz distinta dada por él mismo (Juan&nbsp;15,11).
 - **Amor.** Pero no un amor cualquiera sino la asombrosa capacidad de amar al otro tal cual es (Lucas&nbsp;7,36,50).
-- **Inmortalidad.** Garantía de una vida eterna, es decir de no morir jamás (Juan&nbsp;11,25: 6_40).
+- **Inmortalidad.** Garantía de una vida eterna, es decir de no morir jamás (Juan&nbsp;11,25; 6,40).
 
 La fecha exacta de esta llegada es el 24 de diciembre a las 12 de la noche.
 
